@@ -1,0 +1,10 @@
+{
+    "folders": [
+        {
+            "name": "MySpecialFolder",
+            "monitor_path": "C:\\Users\\riadr\\Desktop\\MySpecialFolder",
+            "backup_path": "C:\\Users\\riadr\\.folder_backup\\MySpecialFolder",
+            "enabled": true
+        }
+    ]
+}
